@@ -1,0 +1,1 @@
+INSERT INTO public.energysources (source_id, source_name, description) VALUES (1, 'Solar', 'Energy generated from sunlight'), (2, 'Wind', 'Energy generated from wind turbines'), (3, 'Hydroelectric', 'Energy generated from flowing water'), (4, 'Geothermal', 'Energy generated from underground heat'), (5, 'Biomass', 'Energy generated from organic materials');
